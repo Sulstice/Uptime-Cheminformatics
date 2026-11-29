@@ -1,7 +1,7 @@
 url: https://cactus.nci.nih.gov/chemical/structure
-status: down
-code: 503
-responseTime: 15232
-lastUpdated: 2026-11-29T03:51:09.502Z
+status: up
+code: 200
+responseTime: 128
+lastUpdated: 2026-11-29T11:06:27.415Z
 startTime: 2022-01-25T00:38:30.000Z
 generator: Upptime <https://github.com/upptime/upptime>
