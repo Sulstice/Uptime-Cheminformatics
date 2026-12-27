@@ -1,7 +1,7 @@
 url: https://www.heraproject.com/RiskAssessment.cfm
-status: up
-code: 200
-responseTime: 3679
-lastUpdated: 2026-12-27T02:49:04.116Z
+status: down
+code: 502
+responseTime: 500
+lastUpdated: 2026-12-27T20:20:24.171Z
 startTime: 2022-01-24T23:06:48.000Z
 generator: Upptime <https://github.com/upptime/upptime>
